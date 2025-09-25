@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japan Trip</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#c0a98b">
+</head>
+<body>
+  <header class="app-header">
+    <h1>🇯🇵 Japan Travel Guide</h1>
+    <p>Tap the share icon → Add to Home Screen to install</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Trip Overview</h2>
+      <ul class="list">
+        <li><span>📅</span> Dates: 23 Jul – 6 Aug</li>
+        <li><span>🗺️</span> Cities: Tokyo → Kyoto → Osaka</li>
+        <li><span>🚆</span> JR/IC: Suica / ICOCA; consider JR Pass if long hops</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Flights</h2>
+      <ul class="list">
+        <li>✈️ LAX → HND | JL 61 | Dep 12:05</li>
+        <li>✈️ KIX → LAX | JL 60 | Dep 16:20</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Places to Visit</h2>
+      <div class="places">
+        <a class="place" href="https://maps.google.com/?q=Senso-ji+Temple" target="_blank">Senso-ji Temple → Guide me</a>
+        <a class="place" href="https://maps.google.com/?q=TeamLab+Planets+Tokyo" target="_blank">teamLab Planets → Guide me</a>
+        <a class="place" href="https://maps.google.com/?q=Fushimi+Inari+Taisha" target="_blank">Fushimi Inari Taisha → Guide me</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Packing List</h2>
+      <ul id="packing" class="checklist"></ul>
+      <div class="row">
+        <input id="item" placeholder="Add item..." />
+        <button id="add">Add</button>
+        <button id="clear">Clear</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Offline ready. Edits save to this device.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
